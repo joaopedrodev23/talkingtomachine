@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pem
+*key
+# Local database
+*.db
+
+# Environment variables (DO NOT upload your API key)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+"app/private.key.pem" 

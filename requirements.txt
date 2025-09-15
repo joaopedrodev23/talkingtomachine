@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+openai
+python-multipart
+PyPDF2
+aiosqlite
+python-dotenv
+jinja2

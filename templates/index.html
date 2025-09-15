@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Chatbot</title>
+  
+  <!-- favicon 🤓 -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤓</text></svg>">
+  
+  <!-- markdown parser -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  
+  <!-- highlight.js -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" id="highlight-style">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="/static/style.css">
+  
+  <!-- JS externo -->
+  <script src="/static/script.js" defer></script>
+</head>
+<body class="dark-theme">
+  <div class="app">
+    <div class="sidebar">
+      <h2>Conversas</h2>
+      <div id="chatList"></div>
+    </div>
+
+    <div class="chat-container">
+      <div class="header">
+        🤓 CHAT HELPER
+        <div>
+          <button onclick="toggleTheme()" id="themeBtn">☀️</button>
+          <button onclick="newChat()">Nova Conversa</button>
+          <button onclick="clearChat()">Limpar</button>
+          <button onclick="exportChat()">Exportar</button>
+          <input type="file" id="fileInput" style="display:none" onchange="uploadFile(event)">
+          <button onclick="document.getElementById('fileInput').click()">📎 Upload</button>
+        </div>
+      </div>
+      <div class="messages" id="messages"></div>
+      <div class="input-container">
+        <input id="userInput" type="text" placeholder="Digite sua mensagem..." />
+        <button onclick="sendMessage()">Enviar</button> 
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -37,8 +37,8 @@ PROJETOCHAT/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/chat-helper.git
-cd chat-helper
+git clone https://github.com/joaopedrodev23/talkingtomachine.git
+cd talkingtomachine
 
 
 2. Create a virtual environment
